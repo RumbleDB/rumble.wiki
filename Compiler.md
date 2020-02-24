@@ -2,4 +2,4 @@ Rumble uses Eclipse Java Compiler(ecj) as it supports a larger variety of errors
 
 Compiler options for can be found in Eclipse documentation [here](https://help.eclipse.org/2019-12/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_options.htm&anchor=formatter).
 
-At the moment, the most interesting setting is `org.eclipse.jdt.core.compiler.problem.unqualifiedFieldAccess`. Briefly, described, accessing class fields without using 'this' keyword of Java is an unqualified access. Rumble coding style enforces avoiding unqualified access and this warning setting maybe upgraded to error in the future.
+At the moment, the most interesting setting is `org.eclipse.jdt.core.compiler.problem.unqualifiedFieldAccess`. Briefly, described, accessing class fields without using 'this' keyword of Java is an unqualified access. Rumble coding style enforces avoiding unqualified access and this warning setting may be upgraded to error in the future.
